@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-22T23:25:52.588Z",
+  "generatedAt": "2026-11-29T23:50:04.301Z",
   "books": [
     {
       "name": "vitepress-docs",
       "file": "vitepress-docs.epub",
-      "size": 638559
+      "size": 659594
     },
     {
       "name": "vite-docs",
       "file": "vite-docs.epub",
-      "size": 640433
+      "size": 640701
     }
   ],
   "failed": [
